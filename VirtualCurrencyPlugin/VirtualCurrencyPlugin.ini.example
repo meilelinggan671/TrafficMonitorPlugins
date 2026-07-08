@@ -1,0 +1,20 @@
+[network]
+; direct keeps the plugin using Binance directly.
+mode=direct
+proxy_base_url=
+key_id=
+secret=
+refresh_interval_seconds=5
+
+[log]
+enabled=false
+retention_days=2
+
+[display]
+value_suffix=
+
+; Example signed proxy mode:
+; mode=signed_proxy
+; proxy_base_url=https://example.com
+; key_id=your-key-id
+; secret=replace-with-your-own-secret

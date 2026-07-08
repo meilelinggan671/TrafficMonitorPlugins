@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{7BE4DA80-D035-4A24-8205-E1C9F14E0F9C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{D1C16C40-64BC-4C62-91AD-DC96AE4892D6}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="include\BinanceFuturesClient.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="include\NetworkConfig.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="include\OptionsDialogLayout.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="include\OptionsDialog.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="include\PluginInterface.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="include\PluginLogger.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="include\PriceParser.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="include\PriceStore.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="include\RequestSigner.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="include\VirtualCurrencyItem.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="include\VirtualCurrencyPlugin.h"><Filter>Header Files</Filter></ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\BinanceFuturesClient.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\dllmain.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\NetworkConfig.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\OptionsDialog.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\PluginLogger.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\PriceParser.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\PriceStore.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\RequestSigner.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\VirtualCurrencyItem.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\VirtualCurrencyPlugin.cpp"><Filter>Source Files</Filter></ClCompile>
+  </ItemGroup>
+</Project>
