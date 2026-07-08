@@ -269,7 +269,7 @@ const wchar_t* WordCountPlugin::GetInfo(PluginInfoIndex index)
     case ITMPlugin::TMI_VERSION:
         return L"1.0.0";
     case ITMPlugin::TMI_URL:
-        return L"https://github.com/lqy/TrafficMonitorPlugins";
+        return L"https://github.com/meilelinggan671/TrafficMonitorPlugins";
     default:
         return L"";
     }

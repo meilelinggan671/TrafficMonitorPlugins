@@ -15,13 +15,13 @@ Body:
 
 1. VirtualCurrencyPlugin
    功能：显示 Binance USDT-M Futures 中 BTC、ETH、BNB、SOL 的价格。
-   源码：https://github.com/lqy/TrafficMonitorPlugins
-   下载：https://github.com/lqy/TrafficMonitorPlugins/releases/tag/v1.0.0
+   源码：https://github.com/meilelinggan671/TrafficMonitorPlugins
+   下载：https://github.com/meilelinggan671/TrafficMonitorPlugins/releases/tag/v1.0.0
 
 2. WordCountPlugin
    功能：显示今日键盘按键次数。
-   源码：https://github.com/lqy/TrafficMonitorPlugins
-   下载：https://github.com/lqy/TrafficMonitorPlugins/releases/tag/v1.0.0
+   源码：https://github.com/meilelinggan671/TrafficMonitorPlugins
+   下载：https://github.com/meilelinggan671/TrafficMonitorPlugins/releases/tag/v1.0.0
 
 已提供 Win32 和 x64 版本。
 ```
